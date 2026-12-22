@@ -1,2 +1,2 @@
-# catalyzt
+# Catalyst
 SLO-Aware LLM Scheduler
