@@ -1,0 +1,3 @@
+/Users/naray/Workspaces/personal-projects/Catalyst/build/CMakeFiles/catalyst.dir
+/Users/naray/Workspaces/personal-projects/Catalyst/build/CMakeFiles/edit_cache.dir
+/Users/naray/Workspaces/personal-projects/Catalyst/build/CMakeFiles/rebuild_cache.dir
